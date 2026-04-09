@@ -1,0 +1,338 @@
+[
+  {
+    "file": "slice001.nii.gz",
+    "id": "slice001",
+    "width": 512,
+    "height": 512,
+    "pixDims": [
+      0.6777340173721313,
+      0.6777340173721313
+    ],
+    "datatypeCode": 4,
+    "minHu": -1024,
+    "maxHu": 1261,
+    "lungArea": 14325.837469683758,
+    "vesselArea": 462.0793386931887,
+    "vesselRatio": 3.2254961685209533
+  },
+  {
+    "file": "slice002.nii.gz",
+    "id": "slice002",
+    "width": 512,
+    "height": 512,
+    "pixDims": [
+      0.78515625,
+      0.78515625
+    ],
+    "datatypeCode": 4,
+    "minHu": -1024,
+    "maxHu": 1556,
+    "lungArea": 33614.89453125,
+    "vesselArea": 868.6067047119141,
+    "vesselRatio": 2.583993544600939
+  },
+  {
+    "file": "slice003.nii.gz",
+    "id": "slice003",
+    "width": 512,
+    "height": 512,
+    "pixDims": [
+      0.78515625,
+      0.78515625
+    ],
+    "datatypeCode": 4,
+    "minHu": -1024,
+    "maxHu": 1932,
+    "lungArea": 30982.566192626953,
+    "vesselArea": 617.7032775878906,
+    "vesselRatio": 1.9937124437900435
+  },
+  {
+    "file": "slice004.nii.gz",
+    "id": "slice004",
+    "width": 648,
+    "height": 512,
+    "pixDims": [
+      0.5339398384094238,
+      0.5335859656333923
+    ],
+    "datatypeCode": 4,
+    "minHu": -8192,
+    "maxHu": 1903,
+    "lungArea": 32178.06232522578,
+    "vesselArea": 495.44597662175613,
+    "vesselRatio": 1.539701090806063
+  },
+  {
+    "file": "slice005.nii.gz",
+    "id": "slice005",
+    "width": 648,
+    "height": 512,
+    "pixDims": [
+      0.5339398384094238,
+      0.5335859656333923
+    ],
+    "datatypeCode": 4,
+    "minHu": -8192,
+    "maxHu": 1691,
+    "lungArea": 31188.02508039507,
+    "vesselArea": 559.8340103862857,
+    "vesselRatio": 1.7950287295946796
+  },
+  {
+    "file": "slice006.nii.gz",
+    "id": "slice006",
+    "width": 615,
+    "height": 512,
+    "pixDims": [
+      0.5543723702430725,
+      0.5542206764221191
+    ],
+    "datatypeCode": 4,
+    "minHu": -8192,
+    "maxHu": 1850,
+    "lungArea": 30438.72549666087,
+    "vesselArea": 648.9006586145933,
+    "vesselRatio": 2.1318259816291514
+  },
+  {
+    "file": "slice007.nii.gz",
+    "id": "slice007",
+    "width": 594,
+    "height": 512,
+    "pixDims": [
+      0.48821547627449036,
+      0.4880703091621399
+    ],
+    "datatypeCode": 4,
+    "minHu": -8192,
+    "maxHu": 18207,
+    "lungArea": 17198.824907061156,
+    "vesselArea": 348.3704454837126,
+    "vesselRatio": 2.0255479508991656
+  },
+  {
+    "file": "slice008.nii.gz",
+    "id": "slice008",
+    "width": 594,
+    "height": 512,
+    "pixDims": [
+      0.48821547627449036,
+      0.4880703091621399
+    ],
+    "datatypeCode": 4,
+    "minHu": -8192,
+    "maxHu": 26756,
+    "lungArea": 24888.709323374682,
+    "vesselArea": 476.56695688606374,
+    "vesselRatio": 1.9147917663954042
+  },
+  {
+    "file": "slice009.nii.gz",
+    "id": "slice009",
+    "width": 581,
+    "height": 512,
+    "pixDims": [
+      0.6335439085960388,
+      0.6339960694313049
+    ],
+    "datatypeCode": 4,
+    "minHu": -8192,
+    "maxHu": 1418,
+    "lungArea": 28022.11322859484,
+    "vesselArea": 445.0440974311343,
+    "vesselRatio": 1.5881889199455312
+  },
+  {
+    "file": "slice010.nii.gz",
+    "id": "slice010",
+    "width": 512,
+    "height": 512,
+    "pixDims": [
+      0.642578125,
+      0.642578125
+    ],
+    "datatypeCode": 4,
+    "minHu": -1024,
+    "maxHu": 3071,
+    "lungArea": 22383.669319152832,
+    "vesselArea": 721.3479118347168,
+    "vesselRatio": 3.2226526471130787
+  },
+  {
+    "file": "slice011.nii.gz",
+    "id": "slice011",
+    "width": 512,
+    "height": 512,
+    "pixDims": [
+      0.685546875,
+      0.685546875
+    ],
+    "datatypeCode": 4,
+    "minHu": -1024,
+    "maxHu": 2063,
+    "lungArea": 17381.06759262085,
+    "vesselArea": 644.8050384521484,
+    "vesselRatio": 3.7098126166076306
+  },
+  {
+    "file": "slice012.nii.gz",
+    "id": "slice012",
+    "width": 512,
+    "height": 512,
+    "pixDims": [
+      0.685546875,
+      0.685546875
+    ],
+    "datatypeCode": 4,
+    "minHu": -1024,
+    "maxHu": 1848,
+    "lungArea": 22570.99619293213,
+    "vesselArea": 1044.7533531188965,
+    "vesselRatio": 4.628742764335985
+  },
+  {
+    "file": "slice013.nii.gz",
+    "id": "slice013",
+    "width": 512,
+    "height": 512,
+    "pixDims": [
+      0.69921875,
+      0.69921875
+    ],
+    "datatypeCode": 4,
+    "minHu": -1024,
+    "maxHu": 2343,
+    "lungArea": 25939.4423828125,
+    "vesselArea": 549.5313110351562,
+    "vesselRatio": 2.1185162846803376
+  },
+  {
+    "file": "slice014.nii.gz",
+    "id": "slice014",
+    "width": 512,
+    "height": 512,
+    "pixDims": [
+      0.69921875,
+      0.69921875
+    ],
+    "datatypeCode": 4,
+    "minHu": -1024,
+    "maxHu": 3071,
+    "lungArea": 26113.493225097656,
+    "vesselArea": 565.1763305664062,
+    "vesselRatio": 2.164307646221823
+  },
+  {
+    "file": "slice015.nii.gz",
+    "id": "slice015",
+    "width": 512,
+    "height": 512,
+    "pixDims": [
+      0.69921875,
+      0.69921875
+    ],
+    "datatypeCode": 4,
+    "minHu": -1024,
+    "maxHu": 1649,
+    "lungArea": 24501.078399658203,
+    "vesselArea": 472.2840270996094,
+    "vesselRatio": 1.9276050604621464
+  },
+  {
+    "file": "slice016.nii.gz",
+    "id": "slice016",
+    "width": 512,
+    "height": 512,
+    "pixDims": [
+      0.76171875,
+      0.76171875
+    ],
+    "datatypeCode": 4,
+    "minHu": -1024,
+    "maxHu": 1541,
+    "lungArea": 27560.81428527832,
+    "vesselArea": 895.2724456787109,
+    "vesselRatio": 3.2483526662596574
+  },
+  {
+    "file": "slice017.nii.gz",
+    "id": "slice017",
+    "width": 512,
+    "height": 512,
+    "pixDims": [
+      0.76171875,
+      0.76171875
+    ],
+    "datatypeCode": 4,
+    "minHu": -1024,
+    "maxHu": 1554,
+    "lungArea": 15079.219436645508,
+    "vesselArea": 1032.2032928466797,
+    "vesselRatio": 6.845203740043865
+  },
+  {
+    "file": "slice018.nii.gz",
+    "id": "slice018",
+    "width": 512,
+    "height": 512,
+    "pixDims": [
+      0.76171875,
+      0.76171875
+    ],
+    "datatypeCode": 4,
+    "minHu": -1024,
+    "maxHu": 1593,
+    "lungArea": 28702.678298950195,
+    "vesselArea": 863.360595703125,
+    "vesselRatio": 3.007944369200914
+  },
+  {
+    "file": "slice019.nii.gz",
+    "id": "slice019",
+    "width": 512,
+    "height": 512,
+    "pixDims": [
+      0.76171875,
+      0.76171875
+    ],
+    "datatypeCode": 4,
+    "minHu": -1024,
+    "maxHu": 2796,
+    "lungArea": 4451.4129638671875,
+    "vesselArea": 369.5972442626953,
+    "vesselRatio": 8.302919708029197
+  },
+  {
+    "file": "slice020.nii.gz",
+    "id": "slice020",
+    "width": 512,
+    "height": 512,
+    "pixDims": [
+      0.7421875,
+      0.7421875
+    ],
+    "datatypeCode": 4,
+    "minHu": -1024,
+    "maxHu": 1406,
+    "lungArea": 13150.257873535156,
+    "vesselArea": 1317.61474609375,
+    "vesselRatio": 10.019687513090101
+  },
+  {
+    "file": "slice021.nii.gz",
+    "id": "slice021",
+    "width": 512,
+    "height": 512,
+    "pixDims": [
+      0.7421875,
+      0.7421875
+    ],
+    "datatypeCode": 4,
+    "minHu": -1024,
+    "maxHu": 1671,
+    "lungArea": 11456.417846679688,
+    "vesselArea": 1077.9983520507812,
+    "vesselRatio": 9.409558611404943
+  }
+]
